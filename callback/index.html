@@ -1,0 +1,4 @@
+<!doctype html><html><head><meta charset=utf-8><title>Tesla Callback</title></head><body>
+<h1>Authorization Code</h1><input id="c" size="80" readonly> <button onclick="navigator.clipboard.writeText(document.getElementById('c').value)">Copy</button>
+<p id="s"></p><script>var p=new URLSearchParams(location.search);document.getElementById("c").value=p.get("code")||"(no code)";document.getElementById("s").textContent=p.get("state")?"state: "+p.get("state"):"";</script>
+</body></html>
